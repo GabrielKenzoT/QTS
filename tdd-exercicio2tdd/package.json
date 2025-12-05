@@ -1,0 +1,17 @@
+{
+  "name": "tdd-exercicio2tdd",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "author": "Gabriel Kenzo Takeuchi",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^30.1.2"
+  },
+  "dependencies": {
+    "node": "^22.19.0"
+  }
+}

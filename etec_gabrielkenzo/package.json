@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "jest": "^30.2.0",
+    "node": "^25.1.0",
+    "supertest": "^7.1.4"
+  },
+  "scripts": {
+    "test": "jest"
+  }
+}
